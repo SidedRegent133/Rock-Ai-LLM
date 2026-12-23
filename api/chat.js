@@ -1,0 +1,1 @@
+export default async function handler(req,res){if(req.method!=="POST"){res.setHeader("Allow","POST");return res.status(405).json({error:"Method not allowed"});}return res.status(503).json({error:"Rock AI is online, but its model provider is not connected yet. Add a server-side AI provider and API key to enable replies."});}
